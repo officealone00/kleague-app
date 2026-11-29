@@ -1,6 +1,30 @@
 {
   "recent": [
     {
+      "date": "2026.11.29",
+      "time": "16:30",
+      "homeId": "K18",
+      "awayId": "K21",
+      "home": "인천",
+      "away": "강원",
+      "homeScore": 1,
+      "awayScore": 4,
+      "stadium": "인천 전용",
+      "status": "finished"
+    },
+    {
+      "date": "2026.11.29",
+      "time": "14:00",
+      "homeId": "K01",
+      "awayId": "K05",
+      "home": "울산",
+      "away": "전북",
+      "homeScore": 1,
+      "awayScore": 2,
+      "stadium": "울산 문수",
+      "status": "finished"
+    },
+    {
       "date": "2026.11.28",
       "time": "16:30",
       "homeId": "K26",
@@ -95,57 +119,9 @@
       "awayScore": 3,
       "stadium": "강릉하이원아레나",
       "status": "finished"
-    },
-    {
-      "date": "2026.11.21",
-      "time": "14:00",
-      "homeId": "K03",
-      "awayId": "K27",
-      "home": "포항",
-      "away": "안양",
-      "homeScore": 1,
-      "awayScore": 1,
-      "stadium": "포항 스틸야드",
-      "status": "finished"
-    },
-    {
-      "date": "2026.11.21",
-      "time": "14:00",
-      "homeId": "K05",
-      "awayId": "K09",
-      "home": "전북",
-      "away": "서울",
-      "homeScore": 0,
-      "awayScore": 1,
-      "stadium": "전주 월드컵",
-      "status": "finished"
     }
   ],
   "upcoming": [
-    {
-      "date": "2026.11.29",
-      "time": "14:00",
-      "homeId": "K01",
-      "awayId": "K05",
-      "home": "울산",
-      "away": "전북",
-      "homeScore": null,
-      "awayScore": null,
-      "stadium": "울산 문수",
-      "status": "scheduled"
-    },
-    {
-      "date": "2026.11.29",
-      "time": "16:30",
-      "homeId": "K18",
-      "awayId": "K21",
-      "home": "인천",
-      "away": "강원",
-      "homeScore": null,
-      "awayScore": null,
-      "stadium": "인천 전용",
-      "status": "scheduled"
-    },
     {
       "date": "2026.12.05",
       "time": "14:00",
