@@ -109,11 +109,11 @@
     "team": "안양",
     "teamId": "K27",
     "playerId": "20240078",
-    "goals": 13,
+    "goals": 14,
     "assists": 7,
-    "attackPoints": 20,
-    "games": 35,
-    "shots": 82,
+    "attackPoints": 21,
+    "games": 36,
+    "shots": 85,
     "perGame": 0
   },
   {
@@ -268,8 +268,8 @@
     "goals": 1,
     "assists": 4,
     "attackPoints": 5,
-    "games": 30,
-    "shots": 16,
+    "games": 31,
+    "shots": 18,
     "perGame": 0
   },
   {
@@ -281,8 +281,8 @@
     "goals": 6,
     "assists": 4,
     "attackPoints": 10,
-    "games": 31,
-    "shots": 24,
+    "games": 32,
+    "shots": 26,
     "perGame": 0
   },
   {
@@ -300,6 +300,19 @@
   },
   {
     "rank": 24,
+    "name": "네게바",
+    "team": "제주",
+    "teamId": "K04",
+    "playerId": "20260228",
+    "goals": 11,
+    "assists": 4,
+    "attackPoints": 15,
+    "games": 35,
+    "shots": 96,
+    "perGame": 0
+  },
+  {
+    "rank": 25,
     "name": "이승우",
     "team": "전북",
     "teamId": "K05",
@@ -309,19 +322,6 @@
     "attackPoints": 12,
     "games": 36,
     "shots": 55,
-    "perGame": 0
-  },
-  {
-    "rank": 25,
-    "name": "김동진",
-    "team": "포항",
-    "teamId": "K03",
-    "playerId": "20240063",
-    "goals": 0,
-    "assists": 4,
-    "attackPoints": 4,
-    "games": 36,
-    "shots": 14,
     "perGame": 0
   },
   {
@@ -339,6 +339,19 @@
   },
   {
     "rank": 27,
+    "name": "김동진",
+    "team": "포항",
+    "teamId": "K03",
+    "playerId": "20240063",
+    "goals": 0,
+    "assists": 4,
+    "attackPoints": 4,
+    "games": 37,
+    "shots": 14,
+    "perGame": 0
+  },
+  {
+    "rank": 28,
     "name": "이민혁",
     "team": "인천",
     "teamId": "K18",
@@ -348,19 +361,6 @@
     "attackPoints": 4,
     "games": 23,
     "shots": 10,
-    "perGame": 0
-  },
-  {
-    "rank": 28,
-    "name": "엘쿠라노",
-    "team": "안양",
-    "teamId": "K27",
-    "playerId": "20260090",
-    "goals": 3,
-    "assists": 3,
-    "attackPoints": 6,
-    "games": 25,
-    "shots": 24,
     "perGame": 0
   },
   {
@@ -374,6 +374,19 @@
     "attackPoints": 6,
     "games": 25,
     "shots": 18,
+    "perGame": 0
+  },
+  {
+    "rank": 30,
+    "name": "엘쿠라노",
+    "team": "안양",
+    "teamId": "K27",
+    "playerId": "20260090",
+    "goals": 3,
+    "assists": 3,
+    "attackPoints": 6,
+    "games": 26,
+    "shots": 26,
     "perGame": 0
   }
 ]

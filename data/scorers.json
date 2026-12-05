@@ -40,6 +40,19 @@
   },
   {
     "rank": 4,
+    "name": "마테우스",
+    "team": "안양",
+    "teamId": "K27",
+    "playerId": "20240078",
+    "goals": 14,
+    "assists": 7,
+    "attackPoints": 21,
+    "games": 36,
+    "shots": 85,
+    "perGame": 0
+  },
+  {
+    "rank": 5,
     "name": "티아고",
     "team": "전북",
     "teamId": "K05",
@@ -49,19 +62,6 @@
     "attackPoints": 14,
     "games": 29,
     "shots": 49,
-    "perGame": 0
-  },
-  {
-    "rank": 5,
-    "name": "마테우스",
-    "team": "안양",
-    "teamId": "K27",
-    "playerId": "20240078",
-    "goals": 13,
-    "assists": 7,
-    "attackPoints": 20,
-    "games": 35,
-    "shots": 82,
     "perGame": 0
   },
   {
@@ -92,6 +92,19 @@
   },
   {
     "rank": 8,
+    "name": "네게바",
+    "team": "제주",
+    "teamId": "K04",
+    "playerId": "20260228",
+    "goals": 11,
+    "assists": 4,
+    "attackPoints": 15,
+    "games": 35,
+    "shots": 96,
+    "perGame": 0
+  },
+  {
+    "rank": 9,
     "name": "김대원",
     "team": "강원",
     "teamId": "K21",
@@ -104,7 +117,7 @@
     "perGame": 0
   },
   {
-    "rank": 9,
+    "rank": 10,
     "name": "갈레고",
     "team": "부천",
     "teamId": "K26",
@@ -114,19 +127,6 @@
     "attackPoints": 15,
     "games": 36,
     "shots": 85,
-    "perGame": 0
-  },
-  {
-    "rank": 10,
-    "name": "네게바",
-    "team": "제주",
-    "teamId": "K04",
-    "playerId": "20260228",
-    "goals": 10,
-    "assists": 3,
-    "attackPoints": 13,
-    "games": 34,
-    "shots": 92,
     "perGame": 0
   },
   {
@@ -235,6 +235,19 @@
   },
   {
     "rank": 19,
+    "name": "이건희",
+    "team": "제주",
+    "teamId": "K04",
+    "playerId": "20200164",
+    "goals": 7,
+    "assists": 3,
+    "attackPoints": 10,
+    "games": 34,
+    "shots": 53,
+    "perGame": 0
+  },
+  {
+    "rank": 20,
     "name": "주민규",
     "team": "대전",
     "teamId": "K10",
@@ -247,7 +260,7 @@
     "perGame": 0
   },
   {
-    "rank": 20,
+    "rank": 21,
     "name": "루빅손",
     "team": "대전",
     "teamId": "K10",
@@ -260,7 +273,7 @@
     "perGame": 0
   },
   {
-    "rank": 21,
+    "rank": 22,
     "name": "가브리엘",
     "team": "부천",
     "teamId": "K26",
@@ -273,7 +286,7 @@
     "perGame": 0
   },
   {
-    "rank": 22,
+    "rank": 23,
     "name": "바 루아",
     "team": "광주",
     "teamId": "K22",
@@ -286,7 +299,7 @@
     "perGame": 0
   },
   {
-    "rank": 23,
+    "rank": 24,
     "name": "신창무",
     "team": "광주",
     "teamId": "K22",
@@ -299,7 +312,7 @@
     "perGame": 0
   },
   {
-    "rank": 24,
+    "rank": 25,
     "name": "마사",
     "team": "대전",
     "teamId": "K10",
@@ -312,7 +325,7 @@
     "perGame": 0
   },
   {
-    "rank": 25,
+    "rank": 26,
     "name": "이승모",
     "team": "서울",
     "teamId": "K09",
@@ -322,19 +335,6 @@
     "attackPoints": 8,
     "games": 30,
     "shots": 31,
-    "perGame": 0
-  },
-  {
-    "rank": 26,
-    "name": "완델손",
-    "team": "포항",
-    "teamId": "K03",
-    "playerId": "20150253",
-    "goals": 6,
-    "assists": 4,
-    "attackPoints": 10,
-    "games": 31,
-    "shots": 24,
     "perGame": 0
   },
   {
@@ -352,15 +352,15 @@
   },
   {
     "rank": 28,
-    "name": "이건희",
-    "team": "제주",
-    "teamId": "K04",
-    "playerId": "20200164",
+    "name": "완델손",
+    "team": "포항",
+    "teamId": "K03",
+    "playerId": "20150253",
     "goals": 6,
-    "assists": 2,
-    "attackPoints": 8,
-    "games": 33,
-    "shots": 51,
+    "assists": 4,
+    "attackPoints": 10,
+    "games": 32,
+    "shots": 26,
     "perGame": 0
   },
   {
@@ -372,7 +372,7 @@
     "goals": 6,
     "assists": 1,
     "attackPoints": 7,
-    "games": 33,
+    "games": 34,
     "shots": 31,
     "perGame": 0
   }

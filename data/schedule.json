@@ -1,6 +1,42 @@
 {
   "recent": [
     {
+      "date": "2026.12.05",
+      "time": "14:00",
+      "homeId": "K35",
+      "awayId": "K03",
+      "home": "김천",
+      "away": "포항",
+      "homeScore": 4,
+      "awayScore": 1,
+      "stadium": "김천 종합",
+      "status": "finished"
+    },
+    {
+      "date": "2026.12.05",
+      "time": "14:00",
+      "homeId": "K27",
+      "awayId": "K22",
+      "home": "안양",
+      "away": "광주",
+      "homeScore": 1,
+      "awayScore": 0,
+      "stadium": "안양 종합",
+      "status": "finished"
+    },
+    {
+      "date": "2026.12.05",
+      "time": "14:00",
+      "homeId": "K04",
+      "awayId": "K26",
+      "home": "제주",
+      "away": "부천",
+      "homeScore": 3,
+      "awayScore": 0,
+      "stadium": "제주 월드컵",
+      "status": "finished"
+    },
+    {
       "date": "2026.11.29",
       "time": "16:30",
       "homeId": "K18",
@@ -83,81 +119,9 @@
       "awayScore": 2,
       "stadium": "광주 월드컵",
       "status": "finished"
-    },
-    {
-      "date": "2026.11.22",
-      "time": "14:00",
-      "homeId": "K35",
-      "awayId": "K04",
-      "home": "김천",
-      "away": "제주",
-      "homeScore": 0,
-      "awayScore": 1,
-      "stadium": "김천 종합",
-      "status": "finished"
-    },
-    {
-      "date": "2026.11.21",
-      "time": "16:30",
-      "homeId": "K18",
-      "awayId": "K01",
-      "home": "인천",
-      "away": "울산",
-      "homeScore": 2,
-      "awayScore": 1,
-      "stadium": "인천 전용",
-      "status": "finished"
-    },
-    {
-      "date": "2026.11.21",
-      "time": "16:30",
-      "homeId": "K21",
-      "awayId": "K10",
-      "home": "강원",
-      "away": "대전",
-      "homeScore": 1,
-      "awayScore": 3,
-      "stadium": "강릉하이원아레나",
-      "status": "finished"
     }
   ],
   "upcoming": [
-    {
-      "date": "2026.12.05",
-      "time": "14:00",
-      "homeId": "K04",
-      "awayId": "K26",
-      "home": "제주",
-      "away": "부천",
-      "homeScore": null,
-      "awayScore": null,
-      "stadium": "제주 월드컵",
-      "status": "scheduled"
-    },
-    {
-      "date": "2026.12.05",
-      "time": "14:00",
-      "homeId": "K27",
-      "awayId": "K22",
-      "home": "안양",
-      "away": "광주",
-      "homeScore": null,
-      "awayScore": null,
-      "stadium": "안양 종합",
-      "status": "scheduled"
-    },
-    {
-      "date": "2026.12.05",
-      "time": "14:00",
-      "homeId": "K35",
-      "awayId": "K03",
-      "home": "김천",
-      "away": "포항",
-      "homeScore": null,
-      "awayScore": null,
-      "stadium": "김천 종합",
-      "status": "scheduled"
-    },
     {
       "date": "2026.12.06",
       "time": "14:00",
