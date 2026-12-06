@@ -1,6 +1,42 @@
 {
   "recent": [
     {
+      "date": "2026.12.06",
+      "time": "14:00",
+      "homeId": "K05",
+      "awayId": "K18",
+      "home": "전북",
+      "away": "인천",
+      "homeScore": 2,
+      "awayScore": 1,
+      "stadium": "전주 월드컵",
+      "status": "finished"
+    },
+    {
+      "date": "2026.12.06",
+      "time": "14:00",
+      "homeId": "K21",
+      "awayId": "K09",
+      "home": "강원",
+      "away": "서울",
+      "homeScore": 1,
+      "awayScore": 1,
+      "stadium": "강릉하이원아레나",
+      "status": "finished"
+    },
+    {
+      "date": "2026.12.06",
+      "time": "14:00",
+      "homeId": "K10",
+      "awayId": "K01",
+      "home": "대전",
+      "away": "울산",
+      "homeScore": 3,
+      "awayScore": 1,
+      "stadium": "대전 월드컵",
+      "status": "finished"
+    },
+    {
       "date": "2026.12.05",
       "time": "14:00",
       "homeId": "K35",
@@ -83,79 +119,31 @@
       "awayScore": 4,
       "stadium": "포항 스틸야드",
       "status": "finished"
-    },
-    {
-      "date": "2026.11.28",
-      "time": "14:00",
-      "homeId": "K27",
-      "awayId": "K04",
-      "home": "안양",
-      "away": "제주",
-      "homeScore": 1,
-      "awayScore": 0,
-      "stadium": "안양 종합",
-      "status": "finished"
-    },
-    {
-      "date": "2026.11.28",
-      "time": "14:00",
-      "homeId": "K09",
-      "awayId": "K10",
-      "home": "서울",
-      "away": "대전",
-      "homeScore": 4,
-      "awayScore": 1,
-      "stadium": "서울 월드컵",
-      "status": "finished"
-    },
-    {
-      "date": "2026.11.22",
-      "time": "14:00",
-      "homeId": "K22",
-      "awayId": "K26",
-      "home": "광주",
-      "away": "부천",
-      "homeScore": 4,
-      "awayScore": 2,
-      "stadium": "광주 월드컵",
-      "status": "finished"
     }
   ],
   "upcoming": [
     {
-      "date": "2026.12.06",
-      "time": "14:00",
-      "homeId": "K10",
-      "awayId": "K01",
-      "home": "대전",
-      "away": "울산",
+      "date": "2026.12.09",
+      "time": "19:00",
+      "homeId": "K31",
+      "awayId": "K22",
+      "home": "서울E",
+      "away": "광주",
       "homeScore": null,
       "awayScore": null,
-      "stadium": "대전 월드컵",
+      "stadium": "목동 종합",
       "status": "scheduled"
     },
     {
-      "date": "2026.12.06",
+      "date": "2026.12.12",
       "time": "14:00",
-      "homeId": "K21",
-      "awayId": "K09",
-      "home": "강원",
-      "away": "서울",
+      "homeId": "K22",
+      "awayId": "K31",
+      "home": "광주",
+      "away": "서울E",
       "homeScore": null,
       "awayScore": null,
-      "stadium": "강릉하이원아레나",
-      "status": "scheduled"
-    },
-    {
-      "date": "2026.12.06",
-      "time": "14:00",
-      "homeId": "K05",
-      "awayId": "K18",
-      "home": "전북",
-      "away": "인천",
-      "homeScore": null,
-      "awayScore": null,
-      "stadium": "전주 월드컵",
+      "stadium": "광주 월드컵",
       "status": "scheduled"
     }
   ]
