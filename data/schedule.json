@@ -121,5 +121,30 @@
       "status": "finished"
     }
   ],
-  "upcoming": []
+  "upcoming": [
+    {
+      "date": "2026.12.09",
+      "time": "19:00",
+      "homeId": "K31",
+      "awayId": "K22",
+      "home": "서울E",
+      "away": "광주",
+      "homeScore": null,
+      "awayScore": null,
+      "stadium": "목동 종합",
+      "status": "scheduled"
+    },
+    {
+      "date": "2026.12.12",
+      "time": "14:00",
+      "homeId": "K22",
+      "awayId": "K31",
+      "home": "광주",
+      "away": "서울E",
+      "homeScore": null,
+      "awayScore": null,
+      "stadium": "광주 월드컵",
+      "status": "scheduled"
+    }
+  ]
 }
