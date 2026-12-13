@@ -1,6 +1,18 @@
 {
   "recent": [
     {
+      "date": "2026.12.12",
+      "time": "14:00",
+      "homeId": "K22",
+      "awayId": "K31",
+      "home": "광주",
+      "away": "서울E",
+      "homeScore": 2,
+      "awayScore": 1,
+      "stadium": "광주 월드컵",
+      "status": "finished"
+    },
+    {
       "date": "2026.12.09",
       "time": "19:00",
       "homeId": "K31",
@@ -107,32 +119,7 @@
       "awayScore": 2,
       "stadium": "울산 문수",
       "status": "finished"
-    },
-    {
-      "date": "2026.11.28",
-      "time": "16:30",
-      "homeId": "K26",
-      "awayId": "K35",
-      "home": "부천",
-      "away": "김천",
-      "homeScore": 1,
-      "awayScore": 2,
-      "stadium": "부천 종합",
-      "status": "finished"
     }
   ],
-  "upcoming": [
-    {
-      "date": "2026.12.12",
-      "time": "14:00",
-      "homeId": "K22",
-      "awayId": "K31",
-      "home": "광주",
-      "away": "서울E",
-      "homeScore": null,
-      "awayScore": null,
-      "stadium": "광주 월드컵",
-      "status": "scheduled"
-    }
-  ]
+  "upcoming": []
 }
